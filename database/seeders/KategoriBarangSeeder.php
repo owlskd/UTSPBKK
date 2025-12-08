@@ -9,10 +9,10 @@ class KategoriBarangSeeder extends Seeder
 {
     public function run(): void
     {
-        DB::table('kategori_barangs')->insert([
-            ['nama' => 'Makanan'],
-            ['nama' => 'Minuman'],
-            ['nama' => 'Bahan Pokok'],
-        ]);
+        $kategoris = ['Makanan', 'Minuman', 'Bahan Pokok'];
+
+        foreach ($kategoris as $nama) {
+            \App\Models\kategori_barang::firstOrCreate(['nama' => $nama]);
+        }
     }
 }
