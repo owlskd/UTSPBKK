@@ -43,9 +43,23 @@
                     <div class="card-header bg-white py-3">
                         <div class="d-flex justify-content-between align-items-center">
                             <h4 class="mb-0"><i class="bi bi-box-seam"></i> Daftar Barang</h4>
-                            <a href="{{ route('barangs.create') }}" class="btn btn-primary">
-                                <i class="bi bi-plus-circle"></i> Tambah Barang
-                            </a>
+                            <div>
+                                <a href="{{ route('pembelian.index') }}" class="btn btn-outline-primary me-2">
+                                    <i class="bi bi-cart-check"></i> Transaksi Penjualan (Kasir)
+                                </a>
+                                <a href="{{ route('kategoris.index') }}" class="btn btn-outline-info me-2">
+                                    <i class="bi bi-tags"></i> Master Kategori
+                                </a>
+                                <a href="{{ route('suppliers.index') }}" class="btn btn-outline-success me-2">
+                                    <i class="bi bi-people"></i> Management Supplier
+                                </a>
+                                <a href="{{ route('barang_masuk.index') }}" class="btn btn-outline-primary me-2">
+                                    <i class="bi bi-arrow-down-circle"></i> Barang Masuk
+                                </a>
+                                <a href="{{ route('barangs.create') }}" class="btn btn-primary">
+                                    <i class="bi bi-plus-circle"></i> Tambah Barang
+                                </a>
+                            </div>
                         </div>
                     </div>
                     <div class="card-body">

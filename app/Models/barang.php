@@ -18,4 +18,9 @@ class barang extends Model
     {
         return $this->belongsTo(kategori_barang::class, 'kategori_id');
     }
+
+    public function barangmasuks()
+    {
+        return $this->hasMany(barangmasuk::class, 'barang_id');
+    }
 }
